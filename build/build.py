@@ -20,7 +20,8 @@ PHONE="952.484.1923"
 # Contact email comes from the SITE_EMAIL environment variable (set in Cloudflare's build settings).
 EMAIL=os.environ.get("SITE_EMAIL","")
 EMAILHTML=f'<br><a href="mailto:{EMAIL}">{EMAIL}</a>' if EMAIL else ''
-NAV=[("buy.html","Buy"),("sell.html","Sell"),("invest.html","Investors"),("neighborhoods.html","Neighborhoods"),("market.html","Market"),("journal.html","Journal"),("index.html#clients","Client perks"),("index.html#about","About")]
+HOMESEARCH="https://www.remax.com/real-estate-agents/derek-jopp-eden-prairie-mn/102380697"
+NAV=[("buy.html","Buy"),(HOMESEARCH,"Search homes"),("sell.html","Sell"),("invest.html","Investors"),("neighborhoods.html","Neighborhoods"),("market.html","Market"),("journal.html","Journal"),("index.html#clients","Client perks"),("index.html#about","About")]
 LOGO='<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#213E5E"/><circle cx="20" cy="20" r="16" fill="none" stroke="#F5F1E8" stroke-width=".8"/><text x="20" y="26" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="16" fill="#F5F1E8">JJ</text></svg>'
 SEARCH="Interactive real estate website draft for a Twin Cities Realtor, styled to match a weekly newsletter. Pages cover buying, selling, city and neighborhood guides and a weekly market snapshot, with newsletter signup and contact forms. Warm paper background, navy and deep red accents, serif headlines."
 SAMEAS=["https://www.linkedin.com/in/derekjopp","https://www.facebook.com/DerekJoppMinnesotaRealEstate","https://www.instagram.com/derekjopp_realestate/","https://x.com/DJrealestatemn","https://maps.google.com/?cid=2581054113725372018","https://www.zillow.com/profile/Derek%20Jopp","https://dereks-newsletter-b3d4db.beehiiv.com"]
@@ -51,7 +52,7 @@ def ld(o):
     o={k:v for k,v in o.items() if v!=""}
     return '<script type="application/ld+json">'+json.dumps(o,ensure_ascii=False).replace('</','<\\/')+'</script>'
 def wrap(fn,title,active,body,desc,extra_ld=None,journal=True,noindex=False):
-    links=''.join(f'<a href="{h}"{" aria-current=\"page\"" if h==active else ""}>{t}</a>' for h,t in NAV)
+    links=''.join(f'<a href="{h}"{" aria-current=\"page\"" if h==active else ""}{" target=\"_blank\" rel=\"noopener\"" if h.startswith("http") else ""}>{t}</a>' for h,t in NAV)
     ex=extra_ld if isinstance(extra_ld,list) else ([extra_ld] if extra_ld else [])
     lds=ld(AGENT)+ld(PERSON)+''.join(ld(x) for x in ex)
     path='/' if fn=='index.html' else '/'+fn[:-5]
@@ -99,7 +100,7 @@ for c in CITIES:
     parts=[f'''<header class="band phero"><div class="wrap"><div>
 <p class="crumb"><a href="neighborhoods.html">Neighborhoods</a> / {e(c["region"])}</p>
 <h1>Living in {e(n)}, MN</h1><p class="lede">{e(c["lede"])}</p>
-<div class="ctas"><a class="btn p" href="#talk">Ask me about {e(n)}</a><a class="btn s" href="buy.html#alerts">Get {e(n)} listing alerts</a></div></div>
+<div class="ctas"><a class="btn p" href="#talk">Ask me about {e(n)}</a><a class="btn s" href="buy.html#alerts">Get {e(n)} listing alerts</a><a class="btn s" href="{HOMESEARCH}" target="_blank" rel="noopener">Search homes for sale</a></div></div>
 {hero}</div></header>''']
     if stats: parts.append(f'<section class="band"><div class="wrap"><h2>The {e(n)} market at a glance</h2><div class="stats">{stats}</div><p class="note">Source: Minneapolis Area Realtors, data through October 2026. Last 12 months unless noted. I update these as new numbers come out.</p></div></section>')
     grid=[]
