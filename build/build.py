@@ -36,7 +36,7 @@ PERSON={"@context":"https://schema.org","@type":"Person","@id":SITE+"/#derek","n
  "worksFor":{"@type":"RealEstateAgent","name":"Team Steady at RE/MAX Results","url":"https://teamsteadyrealestate.com"},
  "alumniOf":{"@type":"CollegeOrUniversity","name":"University of St. Thomas"},
  "homeLocation":{"@type":"City","name":"Eden Prairie, MN"},
- "knowsAbout":["Twin Cities real estate","Rental property investing"],
+ "knowsAbout":["Twin Cities real estate","Rental property investing","Multifamily and apartment buildings","Commercial real estate"],
  "sameAs":SAMEAS}
 MINIJ='''<section class="band minij"><div class="wrap"><div><h2>Get The Jopp Journal every Friday.</h2><p>The market in plain numbers, local spots and weekend plans. Free, one email a week.</p></div>
 <form class="sub" data-sub novalidate><input type="email" placeholder="Your email address" aria-label="Email address" autocomplete="email"><button class="btn r" type="submit">Subscribe free</button><p class="msg" role="status" style="flex-basis:100%;margin:0"></p></form></div></section>'''
@@ -139,7 +139,7 @@ def revs(pred): return '<div class="revs">'+''.join(rev(r) for r in REVIEWS if p
 PAGES=[("index.html","Derek Jopp | West Metro Realtor in Eden Prairie, RE/MAX Results",None,"Derek Jopp is a west metro Realtor with RE/MAX Results in Eden Prairie, helping buyers, sellers and rental investors in Eden Prairie, Minnetonka, Chanhassen, Edina and Bloomington. Author of The Jopp Journal.",None),
  ("buy.html","Buy a Home in Eden Prairie and the West Metro | Derek Jopp","buy.html","How buying a home works with west metro Realtor Derek Jopp: costs, payments, buyer agent agreements and first-time buyer help.","buy"),
  ("sell.html","Sell Your Home in Eden Prairie and the West Metro | Derek Jopp","sell.html","Selling with Derek Jopp, RE/MAX Results: what it costs to sell, how commissions work now, current days on market and a free home value.","sell"),
- ("invest.html","Twin Cities Rental Property and Duplex Investing | Derek Jopp","invest.html","Derek Jopp helps investors buy and sell rental homes, duplexes, triplexes and fourplexes in the Twin Cities, with rent comps, cap rates and cash flow analysis. He owns rentals himself.","invest"),
+ ("invest.html","Twin Cities Investment Property: Rentals, Multifamily and Commercial | Derek Jopp","invest.html","Derek Jopp helps investors buy and sell rental homes, duplexes, apartment buildings and commercial property in the Twin Cities, with rent comps, cap rates and cash flow analysis. He owns rentals himself.","invest"),
  ("market.html","Twin Cities Housing Market Today | Derek Jopp","market.html","The Twin Cities housing market in plain numbers: median price, days on market, inventory and what it means for buyers and sellers.",None),
  ("privacy.html","Privacy Policy | Derek Jopp",None,"How Derek Jopp's website handles the information you share.",None)]
 for fn,title,active,desc,fk in PAGES:
