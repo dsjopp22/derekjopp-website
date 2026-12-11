@@ -5,7 +5,7 @@ CITIES=json.load(open(os.path.join(root,'src','cities.json')))
 REVIEWS=json.load(open(os.path.join(root,'src','reviews.json')))
 FAQS=json.load(open(os.path.join(root,'src','faqs.json')))
 JOURNAL=json.load(open(os.path.join(root,'src','journal.json')))
-DRAFT=True  # set False at launch to remove the draft banner
+DRAFT=False  # set False at launch to remove the draft banner
 SITE="https://derekjopp.com"
 SITEMAP=[]
 def faqhtml(lst): return ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q,a in lst)
