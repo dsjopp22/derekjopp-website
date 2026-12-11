@@ -13,8 +13,26 @@
     f.addEventListener("submit",e=>{
       e.preventDefault();
       const n=f.querySelector("[name=name]").value.trim(),v=f.querySelector("[name=email]").value.trim(),o=f.querySelector(".cmsg");
-      o.textContent=(!n||!okEmail(v))?"Please add your name and a valid email.":"On the live site this reaches Derek right away. This draft does not send anything.";
+      if(!n||!okEmail(v)){o.textContent="Please add your name and a valid email.";return}
+      if(f.querySelector("[name=botcheck]").checked)return;
+      const b=f.querySelector("button[type=submit]"),d=Object.fromEntries(new FormData(f));
+      delete d.botcheck;
+      d.access_key="5d1423e2-bdc4-4d93-8adc-580ff00d2d6d";
+      d.subject="Website inquiry from "+n+(d.topic?" ("+d.topic+")":"");
+      d.from_name="derekjopp.com";
+      d.page=location.pathname.replace(/^\//,"")||"index.html";
+      d.replyto=v;
+      b.disabled=true;o.textContent="Sending...";
+      fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)})
+        .then(r=>r.json()).then(j=>{
+          if(j.success){f.reset();o.textContent="Thanks, "+n.split(" ")[0]+". I got your message and will get back to you soon, usually the same day. Need me sooner? Call or text 952.484.1923."}
+          else throw 0;
+        }).catch(()=>{o.textContent="Sorry, that didn't send. Please call or text 952.484.1923."})
+        .finally(()=>{b.disabled=false});
     });
+    const hp=document.createElement("input");
+    hp.type="checkbox";hp.name="botcheck";hp.tabIndex=-1;hp.setAttribute("aria-hidden","true");hp.autocomplete="off";hp.style.cssText="position:absolute;left:-9999px;width:1px;height:1px;opacity:0";
+    f.appendChild(hp);
   }
   const box=document.querySelector("[data-checks]");
   if(box){
