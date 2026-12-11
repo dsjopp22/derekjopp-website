@@ -192,3 +192,4 @@ footer .logos{align-items:center;gap:20px}
 @media(max-width:640px){.grid4{grid-template-columns:minmax(0,1fr)}}
 .take{border-left:4px solid var(--red)}
 .issue h2 a{color:inherit;text-decoration:none}
+.card.cabin{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}.card.cabin img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}@media(max-width:760px){.card.cabin{grid-template-columns:1fr}}
