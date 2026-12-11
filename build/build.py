@@ -68,11 +68,12 @@ def items(lst):
 for c in CITIES:
     n=c["name"]
     stats=''.join(f'<div class="stat"><div class="v">{e(v)}</div><div class="k">{e(k)}</div></div>' for v,k in c.get("stats",[]))
+    hero=(f'<img class="cityphoto" src="img/{c["photo"][0]}" alt="{e(c["photo"][1])}" width="1600" height="1224">' if c.get("photo") else '<div class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>')
     parts=[f'''<header class="band phero"><div class="wrap"><div>
 <p class="crumb"><a href="neighborhoods.html">Neighborhoods</a> / {e(c["region"])}</p>
 <h1>Living in {e(n)}, MN</h1><p class="lede">{e(c["lede"])}</p>
 <div class="ctas"><a class="btn p" href="#talk">Ask me about {e(n)}</a><a class="btn s" href="buy.html#alerts">Get {e(n)} listing alerts</a></div></div>
-<div class="badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div></div></header>''']
+{hero}</div></header>''']
     if stats: parts.append(f'<section class="band"><div class="wrap"><h2>The {e(n)} market at a glance</h2><div class="stats">{stats}</div><p class="note">Source: Minneapolis Area Realtors, data through October 2026. Last 12 months unless noted. I update these as new numbers come out.</p></div></section>')
     grid=[]
     if c.get("favs"): grid.append(f'<div class="card"><h3>My local favorites</h3><ul class="picks">{items(c["favs"])}</ul></div>')
