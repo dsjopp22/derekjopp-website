@@ -319,7 +319,11 @@
     "They run right through town."
    ]
   ],
-  "schools": "Hopkins Public Schools serves most of Hopkins and parts of Minnetonka."
+  "schools": "Hopkins Public Schools serves most of Hopkins and parts of Minnetonka.",
+  "photo": [
+   "hopkins-water-tower.jpg",
+   "The Hopkins water tower with its raspberry logo"
+  ]
  },
  {
   "slug": "chanhassen",
@@ -571,6 +575,10 @@
    "Lots of older homes and walkable areas, with Blue and Green Line light rail.",
    "Minneapolis requires a Truth in Sale of Housing evaluation before listing.",
    "Prices vary widely from one neighborhood to the next."
+  ],
+  "photo": [
+   "jopp-family-gopher-hockey.jpg",
+   "Derek and his family at a Minnesota Gophers hockey game in Minneapolis"
   ]
  },
  {

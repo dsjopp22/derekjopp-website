@@ -2,6 +2,9 @@ import sys,os,json,html as H
 root=sys.argv[1]
 e=lambda s:H.escape(str(s),quote=True)
 CITIES=json.load(open(os.path.join(root,'src','cities.json')))
+def short(n):
+    p=n.split()
+    return p[0]+' '+p[-1][0]+'.' if len(p)>1 else n
 REVIEWS=json.load(open(os.path.join(root,'src','reviews.json')))
 FAQS=json.load(open(os.path.join(root,'src','faqs.json')))
 JOURNAL=json.load(open(os.path.join(root,'src','journal.json')))
@@ -12,7 +15,7 @@ def faqhtml(lst): return ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</
 def faqld(lst): return {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in lst]}
 def rev(r):
     meta=' &middot; '.join(x for x in [e(r['what']),e(r['src'])+(', '+e(r['when']) if r['when'] else '')] if x)
-    return f'<figure class="rev"><div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>{e(r["text"])}</blockquote><figcaption><b>{e(r["name"])}</b><span>{meta}</span></figcaption></figure>'
+    return f'<figure class="rev"><div class="stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>{e(r["text"])}</blockquote><figcaption><b>{e(short(r["name"]))}</b><span>{meta}</span></figcaption></figure>'
 REVLINKS='<p class="note">Reviews quoted from <a href="https://www.zillow.com/profile/Derek%20Jopp">Zillow</a> and Google. Some are shortened.</p>'
 REGIONS=["West Metro","Minneapolis","St. Paul and East Metro","South Metro"]
 RCOL={"West Metro":"#213E5E","Minneapolis":"#2E5279","St. Paul and East Metro":"#7A3533","South Metro":"#3B5B47"}
@@ -26,7 +29,7 @@ LOGO='<svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle
 SEARCH="Interactive real estate website draft for a Twin Cities Realtor, styled to match a weekly newsletter. Pages cover buying, selling, city and neighborhood guides and a weekly market snapshot, with newsletter signup and contact forms. Warm paper background, navy and deep red accents, serif headlines."
 SAMEAS=["https://www.linkedin.com/in/derekjopp","https://www.facebook.com/DerekJoppMinnesotaRealEstate","https://www.instagram.com/derekjopp_realestate/","https://x.com/DJrealestatemn","https://maps.google.com/?cid=2581054113725372018","https://www.zillow.com/profile/Derek%20Jopp","https://dereks-newsletter-b3d4db.beehiiv.com"]
 AGENT={"@context":"https://schema.org","@type":"RealEstateAgent","@id":SITE+"/#agent","name":"Derek Jopp","url":SITE+"/","image":SITE+"/img/derek-jopp.jpg","logo":SITE+"/img/derek-jopp-logo.png","telephone":"+1-952-484-1923","email":EMAIL,
- "description":"West metro Realtor with RE/MAX Results in Eden Prairie, MN, helping buyers, sellers and rental property investors since 2012. Author of The Jopp Journal, a weekly Twin Cities newsletter.",
+ "description":"Twin Cities Realtor with RE/MAX Results, based in Eden Prairie, MN, helping buyers, sellers and rental property investors since 2012. Author of The Jopp Journal, a weekly Twin Cities newsletter.",
  "knowsAbout":["Residential real estate","Investment and rental property","Duplexes and small multifamily","First-time home buyers","Condos","Eden Prairie","Minnetonka","Chanhassen","Edina","Bloomington","Twin Cities housing market"],
  "address":{"@type":"PostalAddress","streetAddress":"11200 W 78th St","addressLocality":"Eden Prairie","addressRegion":"MN","postalCode":"55344","addressCountry":"US"},
  "areaServed":[{"@type":"City","name":c["name"]+", MN"} for c in CITIES],
@@ -137,8 +140,8 @@ wrap("neighborhoods.html","Twin Cities Neighborhood Guides | Derek Jopp","neighb
 # static pages
 homecards=''.join(card(c).replace('class="hcard"','class="hood hcard"',1) for c in CITIES if c["region"] in ("West Metro",) or c["slug"] in ("minneapolis","st-paul","bloomington"))
 def revs(pred): return '<div class="revs">'+''.join(rev(r) for r in REVIEWS if pred(r))+'</div>'+REVLINKS
-PAGES=[("index.html","Derek Jopp | West Metro Realtor in Eden Prairie, RE/MAX Results",None,"Derek Jopp is a west metro Realtor with RE/MAX Results in Eden Prairie, helping buyers, sellers and rental investors in Eden Prairie, Minnetonka, Chanhassen, Edina and Bloomington. Author of The Jopp Journal.",None),
- ("buy.html","Buy a Home in Eden Prairie and the West Metro | Derek Jopp","buy.html","How buying a home works with west metro Realtor Derek Jopp: costs, payments, buyer agent agreements and first-time buyer help.","buy"),
+PAGES=[("index.html","Derek Jopp | Twin Cities Realtor, RE/MAX Results in Eden Prairie",None,"Derek Jopp is a Twin Cities Realtor with RE/MAX Results in Eden Prairie, helping buyers, sellers and investors in Eden Prairie, Minnetonka, Edina, Minneapolis, St. Paul and across the metro. Author of The Jopp Journal.",None),
+ ("buy.html","Buy a Home in the Twin Cities | Derek Jopp","buy.html","How buying a home works with Twin Cities Realtor Derek Jopp: costs, payments, buyer agent agreements and first-time buyer help.","buy"),
  ("sell.html","Sell Your Home in Eden Prairie and the West Metro | Derek Jopp","sell.html","Selling with Derek Jopp, RE/MAX Results: what it costs to sell, how commissions work now, current days on market and a free home value.","sell"),
  ("invest.html","Twin Cities Investment Property: Rentals, Multifamily and Commercial | Derek Jopp","invest.html","Derek Jopp helps investors buy and sell rental homes, duplexes, apartment buildings and commercial property in the Twin Cities, with rent comps, cap rates and cash flow analysis. He owns rentals himself.","invest"),
  ("market.html","Twin Cities Housing Market Today | Derek Jopp","market.html","The Twin Cities housing market in plain numbers: median price, days on market, inventory and what it means for buyers and sellers.",None),
