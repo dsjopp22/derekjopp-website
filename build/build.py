@@ -26,7 +26,7 @@ FOOT=f'''<footer class="band"><div class="wrap"><div>
 <p style="margin-top:10px">Call or text <a href="tel:9524841923">{PHONE}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a><br>11200 W 78th St, Eden Prairie, MN 55344</p></div>
 <div><p><a href="buy.html">Buy</a> &middot; <a href="sell.html">Sell</a> &middot; <a href="neighborhoods.html">Neighborhoods</a> &middot; <a href="market.html">Market</a></p>
 <p><a href="https://dereks-newsletter-b3d4db.beehiiv.com">Read The Jopp Journal</a></p>
-<div class="logos"><img src="img/team-steady-remax-results-light.png" alt="Team Steady at RE/MAX Results" width="420" height="28" style="max-width:100%;height:auto"></div><p>RE/MAX Results &middot; Team Steady &middot; Minnesota license # ________</p><p>Each office independently owned and operated. Equal Housing Opportunity.</p></div></div></footer>'''
+<div class="logos"><img src="img/team-steady-remax-results-light.png" alt="Team Steady at RE/MAX Results" width="420" height="28" style="max-width:100%;height:auto"></div><p>RE/MAX Results &middot; Team Steady</p><p>Each office independently owned and operated. Equal Housing Opportunity.</p></div></div></footer>'''
 def ld(o): return '<script type="application/ld+json">'+json.dumps(o,ensure_ascii=False).replace('</','<\\/')+'</script>'
 def wrap(fn,title,active,body,desc,extra_ld=None,journal=True):
     links=''.join(f'<a href="{h}"{" aria-current=\"page\"" if h==active else ""}>{t}</a>' for h,t in NAV)
