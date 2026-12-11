@@ -4,7 +4,9 @@
     f.addEventListener("submit",e=>{
       e.preventDefault();
       const v=f.querySelector("input[type=email]").value.trim(),m=f.querySelector(".msg");
-      m.textContent=okEmail(v)?"On the live site this signs you up for The Jopp Journal through beehiiv. This draft does not send anything.":"Please enter a valid email address.";
+      if(!okEmail(v)){m.textContent="Please enter a valid email address.";return}
+      m.textContent="Almost done. Confirm on the Jopp Journal sign-up page that just opened.";
+      window.open("https://dereks-newsletter-b3d4db.beehiiv.com/subscribe?email="+encodeURIComponent(v),"_blank","noopener");
     });
   }
   for(const f of document.querySelectorAll("form[data-lead]")){
