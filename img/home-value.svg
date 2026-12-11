@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of a house with a rising value chart">
+  <rect width="400" height="300" fill="#213E5E"/>
+  <g fill="none" stroke="#F5F1E8" stroke-width="2" opacity=".12"><path d="M0 240h400M0 190h400M0 140h400M0 90h400"/></g>
+  <path d="M40 230 L120 205 L190 212 L270 160 L360 110" fill="none" stroke="#E8C547" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M332 104 L362 108 L354 138" fill="none" stroke="#E8C547" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(120 92)">
+    <path d="M0 70 L80 8 L160 70" fill="none" stroke="#F5F1E8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 58 V150 H140 V58" fill="#F5F1E8"/>
+    <rect x="66" y="96" width="30" height="54" rx="3" fill="#5E2221"/>
+    <rect x="34" y="80" width="22" height="22" rx="2" fill="#213E5E"/>
+    <rect x="106" y="80" width="22" height="22" rx="2" fill="#213E5E"/>
+  </g>
+  <g transform="translate(262 38)">
+    <rect width="104" height="44" rx="8" fill="#F5F1E8"/>
+    <text x="52" y="30" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#213E5E">$ value</text>
+  </g>
+</svg>
