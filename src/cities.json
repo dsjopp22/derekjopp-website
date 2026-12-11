@@ -1,91 +1,938 @@
 [
-{"slug":"eden-prairie","name":"Eden Prairie","region":"West Metro","home":true,
- "photo":["i-love-ep-eden-prairie.jpg","The I love EP sign in Eden Prairie on a sunny fall afternoon"],
- "lede":"Wooded neighborhoods, miles of trails and strong schools, about 20 minutes from downtown Minneapolis. It's also where I live, so this one's personal.",
- "stats":[["$500,000","Median sale price, last 12 months (up 5.7%)"],["48 days","Average days on market"],["98.3%","Of original list price received"],["2.9 months","Supply of homes for sale (Oct 2026)"]],
- "favs":[["Marshall's Farm Market","If you haven't been to Marshall's, it's a must."],["Baker's Ribs","My go-to lunch between showings. 8019 Glen Lane."],["Smith Coffee & Cafe","Coffee in a historic 1877 house on Eden Prairie Road."],["Dairy Queen by bike","A summer night bike ride to DQ is hard to beat."],["Lake Riley","Boating a few minutes from home."],["Schooner Days","A new tradition for us, with neighbors, kids' sports and a great small-town feel."],["Night to Unite","One of my favorite nights of the summer."],["Cedar Hills Bike Park","New mountain bike park in the southwest part of the city, about three miles of trail for all skill levels."]],
- "todo":[["Staring Lake Park","Summer concerts and trails."],["Purgatory Creek Park","An easy loop with the dog."],["Eden Prairie Center","Shopping."]],
- "hoods":[["Cedar Ridge","My own neighborhood, by Cedar Ridge Elementary. Small and walkable, near Marshall's Farm Market."],["Stonegate","About 65 custom homes on wooded lots near Lake Riley, off Pioneer Trail, with a small HOA."],["Bearpath","Gated golf community with 125+ custom homes and a Jack Nicklaus Signature course. Club membership is optional and separate, but HOA dues apply."],["Fairfield","Right next to my own neighborhood. Mostly two-story family homes along Eden Prairie Road, close to Cedar Ridge Elementary and the Big Woods trails."],["Big Woods","Tucked in just northwest of Fairfield, with bigger wooded lots and a quiet, out-of-the-way feel."],["Red Rock","Homes around Red Rock Lake and its park, with a trail around the lake. Boats are limited to 10 horsepower, so the water stays calm."],["The Preserve","One of the city's original planned neighborhoods, from the 1970s. Single-family homes, townhomes and condos with their own HOA, pool, tennis courts and walking trails."],["Hennepin Village","A newer area with single-family homes and townhomes, parks and a community pool."],["Olympic Hills","Homes around Olympic Hills Golf Club, a private course that opened in 1969. Many back right onto the fairways."],["Lake Riley","Straddles the Chanhassen line. Riley Lake Park has a city beach, boat launch and fishing pier."],["Riverview bluffs","Wooded lots on the bluffs above the Minnesota River valley, next to the Minnesota Valley National Wildlife Refuge."],["Southwest Station","Townhomes and condos by SouthWest Station, the planned end of the Green Line light rail extension."]],
- "schools":"Most of the city is in Eden Prairie Schools (ISD 272), with one high school. Some edges fall into neighboring districts, so check the specific address.",
- "good":["Highways 212, 169 and 494 make commutes easy.","Eden Prairie has one of the lower proposed property tax increases in the metro for 2027.","Homes here tend to sell a bit slower than the metro average, which can mean more room to negotiate for buyers."]},
-{"slug":"minnetonka","name":"Minnetonka","region":"West Metro",
- "lede":"Wooded lots, quiet streets and well-regarded schools, just east of Lake Minnetonka.",
- "stats":[["$500,000","Median sale price, last 12 months (flat)"],["50 days","Average days on market"],["97.6%","Of original list price received"],["2.9 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Lone Lake Park","Trails."],["Purgatory Park","Trails."],["Gray's Bay","Where Minnehaha Creek begins."],["Ridgedale Center","Shopping, plus the shops along 394."],["Lake Minnetonka","A few minutes away, best in summer."]],
- "schools":"Served by Minnetonka, Hopkins and Wayzata Public Schools, depending on the address."},
-{"slug":"plymouth","name":"Plymouth","region":"West Metro",
- "lede":"A large, well-run suburb with lakes, miles of trails, and housing from townhomes to lake properties.",
- "stats":[["$505,999","Median sale price, last 12 months (up 1.2%)"],["45 days","Average days on market"],["98.7%","Of original list price received"],["2.8 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["French Regional Park","Swimming and paddling on Medicine Lake."],["Parkers Lake","A trail loop."],["Hilde Performance Center","Summer concerts."],["Citywide trails","Well over 100 miles connecting parks."]],
- "schools":"Served by Wayzata, Robbinsdale, Hopkins and Osseo schools, depending on the address."},
-{"slug":"hopkins","name":"Hopkins","region":"West Metro",
- "lede":"A small city with a real downtown, lots of character, and good value in the west metro.",
- "stats":[["$355,500","Median sale price, last 12 months (down 2.6%)"],["55 days","Average days on market"],["98.1%","Of original list price received"],["3.2 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Mainstreet","A walkable dinner spot."],["Hopkins Center for the Arts","Shows and galleries."],["Raspberry Festival","Every July."],["Regional bike trails","They run right through town."]],
- "schools":"Hopkins Public Schools serves most of Hopkins and parts of Minnetonka."},
-{"slug":"chanhassen","name":"Chanhassen","region":"West Metro",
- "lede":"Lakes, parks and a small-town feel on the southwest edge of the metro, with newer neighborhoods and a big Fourth of July.",
- "stats":[["$596,500","Median sale price, last 12 months (up 13.1%)"],["43 days","Average days on market"],["98.8%","Of original list price received"],["2.2 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Minnesota Landscape Arboretum","On the edge of town."],["Chanhassen Dinner Theatres","Shows."],["Lake Ann Park","Swimming and picnics."],["Lake Minnewashta Regional Park","Swimming and picnics."],["Fourth of July celebration","The city's big summer event."],["Paisley Park","Tours for music fans."],["Holiday Market","Local gifts at the Chanhassen Rec Center each December, a Journal weekend pick."]],
- "schools":"Eastern Carver County Schools (ISD 112), with Chanhassen High School. The northern part of the city is in Minnetonka Public Schools."},
-{"slug":"edina","name":"Edina","region":"West Metro",
- "lede":"Classic neighborhoods, top-rated schools, and walkable spots like 50th and France, right next to Minneapolis.",
- "stats":[["$705,000","Median sale price, last 12 months (up 4.4%)"],["68 days","Average days on market"],["97.0%","Of original list price received"],["3.5 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["50th and France and Grandview","Shopping and dining."],["Centennial Lakes Park","A walking loop, with ice skating in winter."],["Braemar","Golf and skating."],["Southdale","The country's first enclosed shopping mall."],["Edina Art Fair","Every summer."]],
- "schools":"Edina Public Schools (Edina High School). Small parts of the city fall into neighboring districts."},
-{"slug":"minneapolis","name":"Minneapolis","region":"Minneapolis",
- "lede":"A city of distinct neighborhoods: Linden Hills and Kingfield in the southwest, Nokomis and Longfellow near the river, Northeast for the arts, and the North Loop for downtown living.",
- "stats":[["$354,000","Median sale price, last 12 months (up 2.6%)"],["54 days","Average days on market"],["98.7%","Of original list price received"],["3.3 months","Supply of homes for sale (Oct 2026)"]],
- "favs":[["Target Field",""],["Porzana",""],["Varsity Theater",""],["Minnesota Orchestra",""],["IDS Center",""],["Sea Salt at Minnehaha Falls",""],["The Walker's sculpture garden",""],["First Avenue",""],["Matt's Bar",""],["Cuzzy's",""],["Julmarknad at the American Swedish Institute","One of the biggest holiday handcraft markets in the Twin Cities, a Journal weekend pick."]],
- "todo":[["Chain of Lakes","Biking and walking."],["Minnehaha Falls",""],["Grand Rounds","The parkway loop around the city."],["Walker Art Center and the Guthrie",""],["Stone Arch Bridge",""]],
- "schools":"Minneapolis Public Schools, plus charter and private options. Assignment depends on the address, so check before buying.",
- "good":["Lots of older homes and walkable areas, with Blue and Green Line light rail.","Minneapolis requires a Truth in Sale of Housing evaluation before listing.","Prices vary widely from one neighborhood to the next."]},
-{"slug":"st-paul","name":"St. Paul","region":"St. Paul and East Metro",
- "lede":"Historic homes and tree-lined streets, from Summit Avenue to Macalester-Groveland and Highland Park.",
- "stats":[["$300,000","Median sale price, last 12 months (flat)"],["3.1 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Como Park Zoo and Conservatory","Free."],["Grand Avenue","Shopping."],["Mississippi bluffs","Walks along the river."],["Winter Carnival",""],["Union Depot","Holiday tree lighting and movie night in the old train station, a Journal weekend pick."]],
- "schools":"St. Paul Public Schools, plus magnet, charter and private options.",
- "good":["St. Paul requires a Truth-in-Sale of Housing evaluation before listing."]},
-{"slug":"woodbury","name":"Woodbury","region":"St. Paul and East Metro",
- "lede":"Planned, newer neighborhoods with lots of parks and trails.",
- "stats":[["$461,000","Median sale price, last 12 months (up 1.3%)"]],
- "schools":"Mostly South Washington County Schools (ISD 833). Some areas fall in other districts.",
- "good":["Many homes have HOAs, so review the fees and rules before buying."]},
-{"slug":"stillwater","name":"Stillwater","region":"St. Paul and East Metro",
- "lede":"A historic river town on the St. Croix with a walkable downtown.",
- "stats":[["$460,000","Median sale price, last 12 months (down 3.2%)"],["About 38 days","On market for homes that sold"]],
- "schools":"Stillwater Area Public Schools.",
- "good":["The supply of homes for sale nearly doubled from a year earlier, so buyers have more choice."]},
-{"slug":"cottage-grove","name":"Cottage Grove","region":"St. Paul and East Metro",
- "lede":"A mix of 1970s and 80s neighborhoods and newer developments, often priced below Woodbury.",
- "stats":[["$407,675","Median sale price, last 12 months (up 1.9%)"],["3.2 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Cottage Grove Ravine Regional Park","Trails."],["River access",""]],
- "schools":"South Washington County Schools (ISD 833), with Park High School in town."},
-{"slug":"bloomington","name":"Bloomington","region":"South Metro",
- "lede":"Mid-century single-story homes on bigger lots in east Bloomington, split-levels and two-stories near the bluffs and parks on the west side. It's where I grew up.",
- "stats":[["$375,000","Median sale price, last 12 months (flat)"],["36 days","Average days on market"],["99.4%","Of original list price received"],["2.9 months","Supply of homes for sale (Oct 2026)"]],
- "favs":[["Wally's Roast Beef","Lunch only, since 1969."],["Gyropolis","Greek, near 90th and Penn."],["Pig Ate My Pizza","The new west Bloomington location."],["West Side Perk","Coffeehouse on Old Shakopee Road."],["Hyland Hills","Ski area."],["Chutes and Ladders playground","At Hyland Lake."],["Winter Lights Tour","A citywide map of the best-decorated homes every December, a Journal weekend pick."]],
- "todo":[["Hyland Lake Park Reserve","Trails and winter sledding."],["Normandale Lake",""],["Minnesota Valley National Wildlife Refuge",""]],
- "schools":"Bloomington Public Schools, with two high schools, Kennedy and Jefferson. Your address decides which one.",
- "good":["The airport, Mall of America and Blue Line light rail are close by.","Bloomington requires a time-of-sale housing evaluation before listing, so sellers should plan for it early."]},
-{"slug":"richfield","name":"Richfield","region":"South Metro",
- "lede":"Mostly 1940s and 50s ramblers and story-and-a-halfs, right next to Minneapolis.",
- "stats":[["$355,000","Median sale price, last 12 months (down 3.0%)"],["38 days","Average days on market"],["99.4%","Of original list price received"],["2.7 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Wood Lake Nature Center",""],["Richfield outdoor pool",""]],
- "schools":"Richfield Public Schools, including a dual-language immersion elementary program."},
-{"slug":"burnsville","name":"Burnsville","region":"South Metro",
- "lede":"Lots of 1970s and 80s split-levels and two-stories, plus townhomes and condos.",
- "stats":[["$383,000","Median sale price, last 12 months (up 2.6%)"],["45 days","Average days on market"],["98.6%","Of original list price received"],["3.0 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Buck Hill",""],["Ames Center",""],["Lake Alimagnet",""]],
- "schools":"Mostly Burnsville-Eagan-Savage (ISD 191), with some areas in other districts."},
-{"slug":"eagan","name":"Eagan","region":"South Metro",
- "lede":"Mostly 1970s to 90s split-levels and two-stories on wooded lots.",
- "stats":[["$395,900","Median sale price, last 12 months (flat)"],["43 days","Average days on market"],["98.8%","Of original list price received"],["3.0 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Lebanon Hills Regional Park",""],["Cascade Bay",""],["Caponi Art Park",""]],
- "schools":"Mostly District 196, with parts in ISD 191 and ISD 197."},
-{"slug":"lakeville","name":"Lakeville","region":"South Metro",
- "lede":"Lots of new construction and larger lots.",
- "stats":[["$511,955","Median sale price, last 12 months (up 2.4%)"],["58 days","Average days on market"],["97.8%","Of original list price received"],["4.0 months","Supply of homes for sale (Oct 2026)"]],
- "todo":[["Lake Marion",""],["Ritter Farm Park",""],["Pan-O-Prog","The summer festival."]],
- "schools":"Lakeville Area Schools (ISD 194), with Lakeville North and South high schools."}
+ {
+  "slug": "eden-prairie",
+  "name": "Eden Prairie",
+  "region": "West Metro",
+  "home": true,
+  "photo": [
+   "i-love-ep-eden-prairie.jpg",
+   "The I love EP sign in Eden Prairie on a sunny fall afternoon"
+  ],
+  "lede": "Wooded neighborhoods, miles of trails and strong schools, about 20 minutes from downtown Minneapolis. It's also where I live, so this one's personal.",
+  "stats": [
+   [
+    "$500,000",
+    "Median sale price, last 12 months (up 5.7%)"
+   ],
+   [
+    "48 days",
+    "Average days on market"
+   ],
+   [
+    "98.3%",
+    "Of original list price received"
+   ],
+   [
+    "2.9 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "favs": [
+   [
+    "Marshall's Farm Market",
+    "If you haven't been to Marshall's, it's a must."
+   ],
+   [
+    "Baker's Ribs",
+    "My go-to lunch between showings. 8019 Glen Lane."
+   ],
+   [
+    "Smith Coffee & Cafe",
+    "Coffee in a historic 1877 house on Eden Prairie Road."
+   ],
+   [
+    "Dairy Queen by bike",
+    "A summer night bike ride to DQ is hard to beat."
+   ],
+   [
+    "Lake Riley",
+    "Boating a few minutes from home."
+   ],
+   [
+    "Schooner Days",
+    "A new tradition for us, with neighbors, kids' sports and a great small-town feel."
+   ],
+   [
+    "Night to Unite",
+    "One of my favorite nights of the summer."
+   ],
+   [
+    "Cedar Hills Bike Park",
+    "New mountain bike park in the southwest part of the city, about three miles of trail for all skill levels."
+   ]
+  ],
+  "todo": [
+   [
+    "Staring Lake Park",
+    "Summer concerts and trails."
+   ],
+   [
+    "Purgatory Creek Park",
+    "An easy loop with the dog."
+   ],
+   [
+    "Eden Prairie Center",
+    "Shopping."
+   ]
+  ],
+  "hoods": [
+   [
+    "Cedar Ridge",
+    "My own neighborhood, by Cedar Ridge Elementary. Small and walkable, near Marshall's Farm Market."
+   ],
+   [
+    "Stonegate",
+    "About 65 custom homes on wooded lots near Lake Riley, off Pioneer Trail, with a small HOA."
+   ],
+   [
+    "Bearpath",
+    "Gated golf community with 125+ custom homes and a Jack Nicklaus Signature course. Club membership is optional and separate, but HOA dues apply."
+   ],
+   [
+    "Fairfield",
+    "Right next to my own neighborhood. Mostly two-story family homes along Eden Prairie Road, close to Cedar Ridge Elementary and the Big Woods trails."
+   ],
+   [
+    "Big Woods",
+    "Tucked in just northwest of Fairfield, with bigger wooded lots and a quiet, out-of-the-way feel."
+   ],
+   [
+    "Red Rock",
+    "Homes around Red Rock Lake and its park, with a trail around the lake. Boats are limited to 10 horsepower, so the water stays calm."
+   ],
+   [
+    "The Preserve",
+    "One of the city's original planned neighborhoods, from the 1970s. Single-family homes, townhomes and condos with their own HOA, pool, tennis courts and walking trails."
+   ],
+   [
+    "Hennepin Village",
+    "A newer area with single-family homes and townhomes, parks and a community pool."
+   ],
+   [
+    "Olympic Hills",
+    "Homes around Olympic Hills Golf Club, a private course that opened in 1969. Many back right onto the fairways."
+   ],
+   [
+    "Lake Riley",
+    "Straddles the Chanhassen line. Riley Lake Park has a city beach, boat launch and fishing pier."
+   ],
+   [
+    "Riverview bluffs",
+    "Wooded lots on the bluffs above the Minnesota River valley, next to the Minnesota Valley National Wildlife Refuge."
+   ],
+   [
+    "Southwest Station",
+    "Townhomes and condos by SouthWest Station, the planned end of the Green Line light rail extension."
+   ]
+  ],
+  "schools": "Most of the city is in Eden Prairie Schools (ISD 272), with one high school. Some edges fall into neighboring districts, so check the specific address.",
+  "good": [
+   "Highways 212, 169 and 494 make commutes easy.",
+   "Eden Prairie has one of the lower proposed property tax increases in the metro for 2027.",
+   "Homes here tend to sell a bit slower than the metro average, which can mean more room to negotiate for buyers."
+  ],
+  "commute": "About 20 to 25 minutes to downtown Minneapolis without traffic, using Highways 212, 169 or 494. The Green Line light rail extension is scheduled to open in June 2027, with stations in Eden Prairie including SouthWest Station.",
+  "housing": [
+   "Lots of 1970s to 1990s two-stories and split-levels on wooded lots, especially in central and northern Eden Prairie.",
+   "Newer construction and townhomes in areas like Hennepin Village in the south.",
+   "Golf and lake homes in Bearpath, Olympic Hills and around Lake Riley and Red Rock Lake."
+  ],
+  "price": "The 12-month median is $500,000. Townhomes and condos usually come in well below that, most single-family homes land in the $450,000 to $800,000 range, and Bearpath and lakefront homes often top $1 million.",
+  "take": "Eden Prairie is where my family lives, so I'm biased, but it's hard to beat for parks, trails and one big school district. Right now homes are taking a bit longer to sell than a year ago, which gives buyers time to think and room to negotiate.",
+  "faqs": [
+   [
+    "Is Eden Prairie a good place to live?",
+    "For many families, yes. It has one main school district, more than 200 miles of trails and sidewalks, lots of parks and lakes, and easy highway access. It also had one of the lowest proposed property tax levy increases in the metro for 2027, at 2.9%."
+   ],
+   [
+    "What is the median home price in Eden Prairie?",
+    "$500,000 over the last 12 months through October 2026, up 5.7% from a year earlier. Homes sold in about 48 days on average, for 98.3% of their original list price."
+   ],
+   [
+    "What school district is Eden Prairie in?",
+    "Most of the city is in Eden Prairie Schools (ISD 272), which has one high school, Eden Prairie High School. A few edges of the city fall into neighboring districts, so always check the specific address."
+   ],
+   [
+    "When does light rail come to Eden Prairie?",
+    "The Green Line extension is scheduled to open on June 12, 2027, running from Eden Prairie through Minnetonka, Hopkins and St. Louis Park to downtown Minneapolis."
+   ],
+   [
+    "What are the best neighborhoods in Eden Prairie?",
+    "It depends on what you want. Cedar Ridge and Fairfield are classic family neighborhoods near Cedar Ridge Elementary, Bearpath and Olympic Hills are golf communities, and Hennepin Village has newer homes and townhomes. The full list is above."
+   ]
+  ]
+ },
+ {
+  "slug": "minnetonka",
+  "name": "Minnetonka",
+  "region": "West Metro",
+  "lede": "Wooded lots, quiet streets and well-regarded schools, just east of Lake Minnetonka.",
+  "stats": [
+   [
+    "$500,000",
+    "Median sale price, last 12 months (flat)"
+   ],
+   [
+    "50 days",
+    "Average days on market"
+   ],
+   [
+    "97.6%",
+    "Of original list price received"
+   ],
+   [
+    "2.9 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Lone Lake Park",
+    "Trails."
+   ],
+   [
+    "Purgatory Park",
+    "Trails."
+   ],
+   [
+    "Gray's Bay",
+    "Where Minnehaha Creek begins."
+   ],
+   [
+    "Ridgedale Center",
+    "Shopping, plus the shops along 394."
+   ],
+   [
+    "Lake Minnetonka",
+    "A few minutes away, best in summer."
+   ]
+  ],
+  "schools": "Served by Minnetonka, Hopkins and Wayzata Public Schools, depending on the address.",
+  "commute": "About 15 to 25 minutes to downtown Minneapolis, depending on which side of town you're on, using I-394, I-494 or Highway 7. The Green Line extension, scheduled for June 2027, has stations in the Opus area.",
+  "housing": [
+   "Mid-century ramblers, split-levels and walkouts on large wooded lots make up much of the city.",
+   "Newer homes and townhomes are scattered throughout, often on infill lots.",
+   "Lake homes on and near Lake Minnetonka on the west side."
+  ],
+  "price": "The 12-month median is $500,000, flat from a year ago. In October the monthly median was $512,500. Townhomes come in below that, and lakefront homes run well over $1 million.",
+  "take": "Minnetonka values are holding steady, but buyers are taking their time. In October homes took 55 days on average to sell, up from 39 a year earlier, and sellers got 95.7% of their original list price. That's a good setup for buyers who are ready to move.",
+  "faqs": [
+   [
+    "What school district is Minnetonka in?",
+    "It depends on the address. Most of the city is in Minnetonka Public Schools, but parts are in Hopkins and Wayzata Public Schools. Check the specific address before you fall in love with a house."
+   ],
+   [
+    "What is the median home price in Minnetonka?",
+    "$500,000 over the last 12 months through October 2026, flat from a year earlier. The October median alone was $512,500."
+   ],
+   [
+    "How long do homes take to sell in Minnetonka?",
+    "In October 2026, homes took 55 days on average, up from 39 a year earlier. Sellers received 95.7% of their original list price, so there's more room to negotiate than last year."
+   ],
+   [
+    "Is Minnetonka on Lake Minnetonka?",
+    "The city touches the lake at Gray's Bay on its west side, where Minnehaha Creek begins, but most of Minnetonka is wooded neighborhoods a few minutes east of the big lake."
+   ]
+  ]
+ },
+ {
+  "slug": "plymouth",
+  "name": "Plymouth",
+  "region": "West Metro",
+  "lede": "A large, well-run suburb with lakes, miles of trails, and housing from townhomes to lake properties.",
+  "stats": [
+   [
+    "$505,999",
+    "Median sale price, last 12 months (up 1.2%)"
+   ],
+   [
+    "45 days",
+    "Average days on market"
+   ],
+   [
+    "98.7%",
+    "Of original list price received"
+   ],
+   [
+    "2.8 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "French Regional Park",
+    "Swimming and paddling on Medicine Lake."
+   ],
+   [
+    "Parkers Lake",
+    "A trail loop."
+   ],
+   [
+    "Hilde Performance Center",
+    "Summer concerts."
+   ],
+   [
+    "Citywide trails",
+    "Well over 100 miles connecting parks."
+   ]
+  ],
+  "schools": "Served by Wayzata, Robbinsdale, Hopkins and Osseo schools, depending on the address."
+ },
+ {
+  "slug": "hopkins",
+  "name": "Hopkins",
+  "region": "West Metro",
+  "lede": "A small city with a real downtown, lots of character, and good value in the west metro.",
+  "stats": [
+   [
+    "$355,500",
+    "Median sale price, last 12 months (down 2.6%)"
+   ],
+   [
+    "55 days",
+    "Average days on market"
+   ],
+   [
+    "98.1%",
+    "Of original list price received"
+   ],
+   [
+    "3.2 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Mainstreet",
+    "A walkable dinner spot."
+   ],
+   [
+    "Hopkins Center for the Arts",
+    "Shows and galleries."
+   ],
+   [
+    "Raspberry Festival",
+    "Every July."
+   ],
+   [
+    "Regional bike trails",
+    "They run right through town."
+   ]
+  ],
+  "schools": "Hopkins Public Schools serves most of Hopkins and parts of Minnetonka."
+ },
+ {
+  "slug": "chanhassen",
+  "name": "Chanhassen",
+  "region": "West Metro",
+  "lede": "Lakes, parks and a small-town feel on the southwest edge of the metro, with newer neighborhoods and a big Fourth of July.",
+  "stats": [
+   [
+    "$596,500",
+    "Median sale price, last 12 months (up 13.1%)"
+   ],
+   [
+    "43 days",
+    "Average days on market"
+   ],
+   [
+    "98.8%",
+    "Of original list price received"
+   ],
+   [
+    "2.2 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Minnesota Landscape Arboretum",
+    "On the edge of town."
+   ],
+   [
+    "Chanhassen Dinner Theatres",
+    "Shows."
+   ],
+   [
+    "Lake Ann Park",
+    "Swimming and picnics."
+   ],
+   [
+    "Lake Minnewashta Regional Park",
+    "Swimming and picnics."
+   ],
+   [
+    "Fourth of July celebration",
+    "The city's big summer event."
+   ],
+   [
+    "Paisley Park",
+    "Tours for music fans."
+   ],
+   [
+    "Holiday Market",
+    "Local gifts at the Chanhassen Rec Center each December, a Journal weekend pick."
+   ]
+  ],
+  "schools": "Eastern Carver County Schools (ISD 112), with Chanhassen High School. The northern part of the city is in Minnetonka Public Schools.",
+  "commute": "About 25 to 30 minutes to downtown Minneapolis without traffic, mostly via Highway 212.",
+  "housing": [
+   "Lots of 1990s and newer two-stories in planned neighborhoods.",
+   "Lake homes on Lake Minnewashta, Lake Ann, Lotus Lake and Lake Riley.",
+   "Townhomes near downtown Chanhassen and along Highway 5."
+  ],
+  "price": "The 12-month median is $596,500, up 13.1% from a year earlier, one of the biggest jumps in the west metro. Homes sold in about 43 days on average.",
+  "take": "Chanhassen is one of the tighter markets in the west metro right now, with about 2.2 months of supply. Buyers should be ready to move on the right house, and sellers are in a strong spot if the home is priced right.",
+  "faqs": [
+   [
+    "What school district is Chanhassen in?",
+    "Most of Chanhassen is in Eastern Carver County Schools (ISD 112), with Chanhassen High School. The northern part of the city is in Minnetonka Public Schools."
+   ],
+   [
+    "What is the median home price in Chanhassen?",
+    "$596,500 over the last 12 months through October 2026, up 13.1% from a year earlier."
+   ],
+   [
+    "Is Chanhassen a seller's market?",
+    "It's tighter than most of the metro. Supply was about 2.2 months in October 2026, compared with 3.2 months metro-wide, and sellers received 98.8% of their original list price."
+   ],
+   [
+    "What is there to do in Chanhassen?",
+    "Lake Ann and Lake Minnewashta parks for swimming, the Minnesota Landscape Arboretum, Chanhassen Dinner Theatres, Paisley Park tours and a big Fourth of July celebration."
+   ]
+  ]
+ },
+ {
+  "slug": "edina",
+  "name": "Edina",
+  "region": "West Metro",
+  "lede": "Classic neighborhoods, top-rated schools, and walkable spots like 50th and France, right next to Minneapolis.",
+  "stats": [
+   [
+    "$705,000",
+    "Median sale price, last 12 months (up 4.4%)"
+   ],
+   [
+    "68 days",
+    "Average days on market"
+   ],
+   [
+    "97.0%",
+    "Of original list price received"
+   ],
+   [
+    "3.5 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "50th and France and Grandview",
+    "Shopping and dining."
+   ],
+   [
+    "Centennial Lakes Park",
+    "A walking loop, with ice skating in winter."
+   ],
+   [
+    "Braemar",
+    "Golf and skating."
+   ],
+   [
+    "Southdale",
+    "The country's first enclosed shopping mall."
+   ],
+   [
+    "Edina Art Fair",
+    "Every summer."
+   ]
+  ],
+  "schools": "Edina Public Schools (Edina High School). Small parts of the city fall into neighboring districts.",
+  "commute": "About 15 minutes to downtown Minneapolis via Highway 100 or I-35W, and close to the airport and Southdale.",
+  "housing": [
+   "Older homes from the 1920s to 1950s in neighborhoods like the Country Club District and Morningside, near 50th and France.",
+   "Mid-century ramblers and split-levels across much of the city, many being remodeled or replaced with new construction.",
+   "Condos and townhomes around Southdale, Centennial Lakes and Grandview."
+  ],
+  "price": "The 12-month median is $705,000, up 4.4%. Condos near Southdale can start well under $300,000, while new construction and homes in the Country Club District often run well over $1 million.",
+  "take": "Edina has the most supply of these five cities, about 3.5 months, and homes averaged 68 days on the market. Buyers have real negotiating room right now, especially above $1 million. Updated homes that are priced right still move.",
+  "faqs": [
+   [
+    "What is the median home price in Edina?",
+    "$705,000 over the last 12 months through October 2026, up 4.4% from a year earlier."
+   ],
+   [
+    "How long do homes take to sell in Edina?",
+    "About 68 days on average over the last 12 months, longer than most of the metro, with about 3.5 months of supply in October 2026."
+   ],
+   [
+    "What school district is Edina in?",
+    "Most of the city is in Edina Public Schools, with Edina High School. Small parts fall into neighboring districts, so check the specific address."
+   ],
+   [
+    "Is Edina walkable?",
+    "Parts of it are. The neighborhoods around 50th and France and Grandview have shops, restaurants and coffee within walking distance, and Centennial Lakes has a walking loop. Most of the city is more suburban."
+   ]
+  ]
+ },
+ {
+  "slug": "minneapolis",
+  "name": "Minneapolis",
+  "region": "Minneapolis",
+  "lede": "A city of distinct neighborhoods: Linden Hills and Kingfield in the southwest, Nokomis and Longfellow near the river, Northeast for the arts, and the North Loop for downtown living.",
+  "stats": [
+   [
+    "$354,000",
+    "Median sale price, last 12 months (up 2.6%)"
+   ],
+   [
+    "54 days",
+    "Average days on market"
+   ],
+   [
+    "98.7%",
+    "Of original list price received"
+   ],
+   [
+    "3.3 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "favs": [
+   [
+    "Target Field",
+    ""
+   ],
+   [
+    "Porzana",
+    ""
+   ],
+   [
+    "Varsity Theater",
+    ""
+   ],
+   [
+    "Minnesota Orchestra",
+    ""
+   ],
+   [
+    "IDS Center",
+    ""
+   ],
+   [
+    "Sea Salt at Minnehaha Falls",
+    ""
+   ],
+   [
+    "The Walker's sculpture garden",
+    ""
+   ],
+   [
+    "First Avenue",
+    ""
+   ],
+   [
+    "Matt's Bar",
+    ""
+   ],
+   [
+    "Cuzzy's",
+    ""
+   ],
+   [
+    "Julmarknad at the American Swedish Institute",
+    "One of the biggest holiday handcraft markets in the Twin Cities, a Journal weekend pick."
+   ]
+  ],
+  "todo": [
+   [
+    "Chain of Lakes",
+    "Biking and walking."
+   ],
+   [
+    "Minnehaha Falls",
+    ""
+   ],
+   [
+    "Grand Rounds",
+    "The parkway loop around the city."
+   ],
+   [
+    "Walker Art Center and the Guthrie",
+    ""
+   ],
+   [
+    "Stone Arch Bridge",
+    ""
+   ]
+  ],
+  "schools": "Minneapolis Public Schools, plus charter and private options. Assignment depends on the address, so check before buying.",
+  "good": [
+   "Lots of older homes and walkable areas, with Blue and Green Line light rail.",
+   "Minneapolis requires a Truth in Sale of Housing evaluation before listing.",
+   "Prices vary widely from one neighborhood to the next."
+  ]
+ },
+ {
+  "slug": "st-paul",
+  "name": "St. Paul",
+  "region": "St. Paul and East Metro",
+  "lede": "Historic homes and tree-lined streets, from Summit Avenue to Macalester-Groveland and Highland Park.",
+  "stats": [
+   [
+    "$300,000",
+    "Median sale price, last 12 months (flat)"
+   ],
+   [
+    "3.1 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Como Park Zoo and Conservatory",
+    "Free."
+   ],
+   [
+    "Grand Avenue",
+    "Shopping."
+   ],
+   [
+    "Mississippi bluffs",
+    "Walks along the river."
+   ],
+   [
+    "Winter Carnival",
+    ""
+   ],
+   [
+    "Union Depot",
+    "Holiday tree lighting and movie night in the old train station, a Journal weekend pick."
+   ]
+  ],
+  "schools": "St. Paul Public Schools, plus magnet, charter and private options.",
+  "good": [
+   "St. Paul requires a Truth-in-Sale of Housing evaluation before listing."
+  ]
+ },
+ {
+  "slug": "woodbury",
+  "name": "Woodbury",
+  "region": "St. Paul and East Metro",
+  "lede": "Planned, newer neighborhoods with lots of parks and trails.",
+  "stats": [
+   [
+    "$461,000",
+    "Median sale price, last 12 months (up 1.3%)"
+   ]
+  ],
+  "schools": "Mostly South Washington County Schools (ISD 833). Some areas fall in other districts.",
+  "good": [
+   "Many homes have HOAs, so review the fees and rules before buying."
+  ],
+  "noindex": true
+ },
+ {
+  "slug": "stillwater",
+  "name": "Stillwater",
+  "region": "St. Paul and East Metro",
+  "lede": "A historic river town on the St. Croix with a walkable downtown.",
+  "stats": [
+   [
+    "$460,000",
+    "Median sale price, last 12 months (down 3.2%)"
+   ],
+   [
+    "About 38 days",
+    "On market for homes that sold"
+   ]
+  ],
+  "schools": "Stillwater Area Public Schools.",
+  "good": [
+   "The supply of homes for sale nearly doubled from a year earlier, so buyers have more choice."
+  ],
+  "noindex": true
+ },
+ {
+  "slug": "cottage-grove",
+  "name": "Cottage Grove",
+  "region": "St. Paul and East Metro",
+  "lede": "A mix of 1970s and 80s neighborhoods and newer developments, often priced below Woodbury.",
+  "stats": [
+   [
+    "$407,675",
+    "Median sale price, last 12 months (up 1.9%)"
+   ],
+   [
+    "3.2 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Cottage Grove Ravine Regional Park",
+    "Trails."
+   ],
+   [
+    "River access",
+    ""
+   ]
+  ],
+  "schools": "South Washington County Schools (ISD 833), with Park High School in town.",
+  "noindex": true
+ },
+ {
+  "slug": "bloomington",
+  "name": "Bloomington",
+  "region": "South Metro",
+  "lede": "Mid-century single-story homes on bigger lots in east Bloomington, split-levels and two-stories near the bluffs and parks on the west side. It's where I grew up.",
+  "stats": [
+   [
+    "$375,000",
+    "Median sale price, last 12 months (flat)"
+   ],
+   [
+    "36 days",
+    "Average days on market"
+   ],
+   [
+    "99.4%",
+    "Of original list price received"
+   ],
+   [
+    "2.9 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "favs": [
+   [
+    "Wally's Roast Beef",
+    "Lunch only, since 1969."
+   ],
+   [
+    "Gyropolis",
+    "Greek, near 90th and Penn."
+   ],
+   [
+    "Pig Ate My Pizza",
+    "The new west Bloomington location."
+   ],
+   [
+    "West Side Perk",
+    "Coffeehouse on Old Shakopee Road."
+   ],
+   [
+    "Hyland Hills",
+    "Ski area."
+   ],
+   [
+    "Chutes and Ladders playground",
+    "At Hyland Lake."
+   ],
+   [
+    "Winter Lights Tour",
+    "A citywide map of the best-decorated homes every December, a Journal weekend pick."
+   ]
+  ],
+  "todo": [
+   [
+    "Hyland Lake Park Reserve",
+    "Trails and winter sledding."
+   ],
+   [
+    "Normandale Lake",
+    ""
+   ],
+   [
+    "Minnesota Valley National Wildlife Refuge",
+    ""
+   ]
+  ],
+  "schools": "Bloomington Public Schools, with two high schools, Kennedy and Jefferson. Your address decides which one.",
+  "good": [
+   "The airport, Mall of America and Blue Line light rail are close by.",
+   "Bloomington requires a time-of-sale housing evaluation before listing, so sellers should plan for it early."
+  ],
+  "commute": "About 15 to 20 minutes to downtown Minneapolis via I-35W or Highway 77, and right next to the airport and Mall of America, with Blue Line light rail on the east side.",
+  "housing": [
+   "Mid-century ramblers and one-story homes on bigger lots in east Bloomington.",
+   "Split-levels and two-stories in west Bloomington, many near the bluffs and parks.",
+   "Condos and townhomes near the 494 corridor and Normandale Lake."
+  ],
+  "price": "The 12-month median is $375,000, flat from a year ago, which makes Bloomington one of the more affordable cities in the south and west metro. Homes sold in about 36 days on average.",
+  "take": "I grew up in Bloomington, and it's still one of the best values close to everything. Homes here sell faster than in most nearby suburbs, at 99.4% of list on average. Sellers should plan for the city's required time-of-sale evaluation before listing.",
+  "faqs": [
+   [
+    "What is the median home price in Bloomington, MN?",
+    "$375,000 over the last 12 months through October 2026, flat from a year earlier. Homes sold in about 36 days on average, for 99.4% of their original list price."
+   ],
+   [
+    "Does Bloomington require a time-of-sale inspection?",
+    "Yes. Bloomington requires a time-of-sale housing evaluation before a home is listed. Plan for it early so it doesn't delay your listing."
+   ],
+   [
+    "What high school will my kids go to in Bloomington?",
+    "Bloomington Public Schools has two high schools, Kennedy and Jefferson. Generally east Bloomington feeds Kennedy and west Bloomington feeds Jefferson, but your address decides, so check before you buy."
+   ],
+   [
+    "Is Bloomington a good place to buy a first home?",
+    "For a lot of first-time buyers, yes. Prices are lower than Edina or Eden Prairie, there are plenty of ramblers and split-levels, and you're close to the airport, Mall of America, I-494 and Blue Line light rail."
+   ]
+  ]
+ },
+ {
+  "slug": "richfield",
+  "name": "Richfield",
+  "region": "South Metro",
+  "lede": "Mostly 1940s and 50s ramblers and story-and-a-halfs, right next to Minneapolis.",
+  "stats": [
+   [
+    "$355,000",
+    "Median sale price, last 12 months (down 3.0%)"
+   ],
+   [
+    "38 days",
+    "Average days on market"
+   ],
+   [
+    "99.4%",
+    "Of original list price received"
+   ],
+   [
+    "2.7 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Wood Lake Nature Center",
+    ""
+   ],
+   [
+    "Richfield outdoor pool",
+    ""
+   ]
+  ],
+  "schools": "Richfield Public Schools, including a dual-language immersion elementary program."
+ },
+ {
+  "slug": "burnsville",
+  "name": "Burnsville",
+  "region": "South Metro",
+  "lede": "Lots of 1970s and 80s split-levels and two-stories, plus townhomes and condos.",
+  "stats": [
+   [
+    "$383,000",
+    "Median sale price, last 12 months (up 2.6%)"
+   ],
+   [
+    "45 days",
+    "Average days on market"
+   ],
+   [
+    "98.6%",
+    "Of original list price received"
+   ],
+   [
+    "3.0 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Buck Hill",
+    ""
+   ],
+   [
+    "Ames Center",
+    ""
+   ],
+   [
+    "Lake Alimagnet",
+    ""
+   ]
+  ],
+  "schools": "Mostly Burnsville-Eagan-Savage (ISD 191), with some areas in other districts.",
+  "noindex": true
+ },
+ {
+  "slug": "eagan",
+  "name": "Eagan",
+  "region": "South Metro",
+  "lede": "Mostly 1970s to 90s split-levels and two-stories on wooded lots.",
+  "stats": [
+   [
+    "$395,900",
+    "Median sale price, last 12 months (flat)"
+   ],
+   [
+    "43 days",
+    "Average days on market"
+   ],
+   [
+    "98.8%",
+    "Of original list price received"
+   ],
+   [
+    "3.0 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Lebanon Hills Regional Park",
+    ""
+   ],
+   [
+    "Cascade Bay",
+    ""
+   ],
+   [
+    "Caponi Art Park",
+    ""
+   ]
+  ],
+  "schools": "Mostly District 196, with parts in ISD 191 and ISD 197.",
+  "noindex": true
+ },
+ {
+  "slug": "lakeville",
+  "name": "Lakeville",
+  "region": "South Metro",
+  "lede": "Lots of new construction and larger lots.",
+  "stats": [
+   [
+    "$511,955",
+    "Median sale price, last 12 months (up 2.4%)"
+   ],
+   [
+    "58 days",
+    "Average days on market"
+   ],
+   [
+    "97.8%",
+    "Of original list price received"
+   ],
+   [
+    "4.0 months",
+    "Supply of homes for sale (Oct 2026)"
+   ]
+  ],
+  "todo": [
+   [
+    "Lake Marion",
+    ""
+   ],
+   [
+    "Ritter Farm Park",
+    ""
+   ],
+   [
+    "Pan-O-Prog",
+    "The summer festival."
+   ]
+  ],
+  "schools": "Lakeville Area Schools (ISD 194), with Lakeville North and South high schools.",
+  "noindex": true
+ }
 ]
